@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Models - Motorcycle Collection</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://logos-world.net/wp-content/uploads/2021/03/BMW-Logo.png" alt="BMW" height="40">
+                <span class="ms-2 fw-bold">BMW MOTORRAD</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="models.html">Models</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex">
+                    <button class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signinModal">
+                        <i class="fas fa-user"></i> Sign In
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" style="min-height: 50vh;">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 text-center">
+                    <h1 class="hero-title">
+                        <span class="brand-name">BMW</span>
+                        <span class="tagline">MODELS</span>
+                    </h1>
+                    <p class="hero-subtitle">Discover the complete range of BMW motorcycles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Sport Bikes -->
+                <div class="col-12">
+                    <h2 class="section-title text-center mb-4">Sport Bikes</h2>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/bmw-s-1000-r-standard1757934810092.jpg?q=80" alt="BMW S S1000RR" class="img-fluid">
+                            <div class="model-overlay">
+                               
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW S S1000RR</h5>
+                            <p class="model-specs">999cc • 167.6 HP • 3.21s 0-100</p>
+                            <p class="model-description">The ultimate superbike for track and road performance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://imgd.aeplcdn.com/1056x594/n/bw/models/colors/bmw-select-model-light-white--m-motorsport-1688107302188.jpg?q=80" alt="BMW M1000RR" class="img-fluid">
+                            <div class="model-overlay">
+                              
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW M1000RR</h5>
+                            <p class="model-specs">999cc • 205 HP • 3.1s 0-100</p>
+                            <p class="model-description">Competition-ready superbike with M Performance parts.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Adventure Bikes -->
+                <div class="col-12">
+                    <h2 class="section-title text-center mb-4">Adventure Bikes</h2>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://imgd.aeplcdn.com/664x374/n/bw/models/colors/bmw-select-model-gs-trophy-1676369938888.png?q=80" alt="BMW R1250GS" class="img-fluid">
+                            <div class="model-overlay">
+                               
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW R1250GS</h5>
+                            <p class="model-specs">1254cc • 136 HP • Adventure</p>
+                            <p class="model-description">The world's most popular adventure motorcycle.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://i.pinimg.com/originals/fc/a6/a1/fca6a1313665065ead292c423d0ded0d.jpg" alt="BMW F850GS" class="img-fluid">
+                            <div class="model-overlay">
+                               
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW F850GS</h5>
+                            <p class="model-specs">853cc • 95 HP • Mid-size Adventure</p>
+                            <p class="model-description">Versatile adventure bike for all terrains.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://i.pinimg.com/originals/9a/0c/ad/9a0cadd39af07aa3ed35910f90d817bd.jpg" alt="BMW R1250GS Adventure" class="img-fluid">
+                            <div class="model-overlay">
+                               
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW R1250GS Adventure</h5>
+                            <p class="model-specs">1254cc • 136 HP • Long-distance</p>
+                            <p class="model-description">Ultimate long-distance adventure touring.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Touring Bikes -->
+                <div class="col-12">
+                    <h2 class="section-title text-center mb-4">Touring Bikes</h2>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://i.pinimg.com/736x/3b/3d/c0/3b3dc05a14effb09ce566cedba573e02.jpg" alt="BMW K1600GTL" class="img-fluid">
+                            <div class="model-overlay">
+                               
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW K1600GTL</h5>
+                            <p class="model-specs">1649cc • 160 HP • Luxury Touring</p>
+                            <p class="model-description">Ultimate luxury touring with inline-6 engine.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://i.pinimg.com/originals/70/8e/a5/708ea56b42647f9c15915851105cd43b.webp" alt="BMW R1250RT" class="img-fluid">
+                            <div class="model-overlay">
+                               
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW R1250RT</h5>
+                            <p class="model-specs">1254cc • 136 HP • Sport Touring</p>
+                            <p class="model-description">Perfect balance of sport and touring comfort.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

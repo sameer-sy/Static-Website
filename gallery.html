@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Gallery - Motorcycle Images</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lightbox CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+</head>
+<body class="dark-theme">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://logos-world.net/wp-content/uploads/2021/03/BMW-Logo.png" alt="BMW" height="40">
+                <span class="ms-2 fw-bold">BMW MOTORRAD</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="models.html">Models</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex">
+                    <button class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signinModal">
+                        <i class="fas fa-user"></i> Sign In
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" style="min-height: 50vh;">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 text-center">
+                    <h1 class="hero-title">
+                        <span class="brand-name">BMW</span>
+                        <span class="tagline">GALLERY</span>
+                    </h1>
+                    <p class="hero-subtitle">Experience BMW motorcycles through stunning visuals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="py-4 bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <button class="btn btn-outline-primary active" data-filter="all">All</button>
+                        <button class="btn btn-outline-primary" data-filter="sport">Sport</button>
+                        <button class="btn btn-outline-primary" data-filter="adventure">Adventure</button>
+                        <button class="btn btn-outline-primary" data-filter="cars">Cars</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-3 gallery-grid">
+                <!-- Sport Bikes -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="sport">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW S1000RR">
+                            <img src="https://images.pexels.com/photos/10143916/pexels-photo-10143916.jpeg"alt="BMW S1000RR" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW S1000RR</h5>
+                                    <p>Ultimate Superbike</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="sport">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW M1000RR">
+                            <img src="https://i.pinimg.com/1200x/d8/79/ff/d879ff73d06669649a8085c02fe0a59b.jpg" alt="BMW M1000RR" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW M1000RR</h5>
+                                    <p>Competition Superbike</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="sport">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW M1000RR">
+                            <img src="https://i.pinimg.com/736x/a9/d0/bd/a9d0bd755dea8980f6da06e3232d7b46.jpg" alt="BMW M1000RR" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW M1000RR</h5>
+                                    <p>2020 Model</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Adventure Bikes -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="adventure">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW R1250GS">
+                            <img src="https://i.pinimg.com/1200x/99/fc/c9/99fcc9256f0cddb8e30337f246518ef4.jpg" alt="BMW R1250GS" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW R1250GS</h5>
+                                    <p>Adventure Touring</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="adventure">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW F850GS">
+                            <img src="https://i.pinimg.com/736x/2d/fe/79/2dfe79fecdeda729ba81331af162b7bb.jpg" alt="BMW F850GS" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW XR S1000 GS</h5>
+                                    </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                 <div class="col-lg-4 col-md-6 gallery-item" data-category="adventure">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW F850GS">
+                            <img src="https://i.pinimg.com/736x/83/76/a8/8376a813a342eb4b04c7f1b931393747.jpg" alt="BMW F850GS" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW F830 GS</h5>
+                                    </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- car -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="cars">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW K1600GTL">
+                            <img src="https://i.pinimg.com/1200x/18/5e/ce/185ecef768d84854d8b116f62b6c6383.jpg" alt="BMW K1600GTL" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW M5 F90</h5>
+                                    </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="cars">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW R1250RT">
+                            <img src="https://i.pinimg.com/1200x/4e/bf/e8/4ebfe8d84b77e341ef862db9e0f8fed1.jpg" alt="BMW R1250RT" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW M8</h5>
+                                    </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                 <div class="col-lg-4 col-md-6 gallery-item" data-category="cars">
+                    <div class="gallery-card">
+                        <a href="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="BMW R1250RT">
+                            <img src="https://i.pinimg.com/736x/fa/68/cf/fa68cf7658fabec81254ca2ebba0ae5e.jpg" alt="BMW R1250RT" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-info">
+                                    <h5>BMW M4</h5>
+                                
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Concept Bikes -->
+               
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+    <script>
+        // Gallery filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('[data-filter]');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter gallery items
+                    galleryItems.forEach(item => {
+                        const category = item.getAttribute('data-category');
+
+                        if (filter === 'all' || category === filter) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 100);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Initialize lightbox
+            lightbox.option({
+                'resizeDuration': 200,
+                'wrapAround': true,
+                'albumLabel': 'BMW %1 of %2'
+            });
+        });
+    </script>
+</body>
+</html>

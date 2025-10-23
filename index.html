@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW - Ultimate Driving Experience</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://logos-world.net/wp-content/uploads/2021/03/BMW-Logo.png" alt="BMW" height="40">
+                <span class="ms-2 fw-bold">BMW MOTORRAD</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="models.html">Models</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex">
+                    <button class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signinModal">
+                        <i class="fas fa-user"></i> Sign In
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Car Animation -->
+    <section class="hero-section">
+        <div class="car-animation" id="bmwCar">
+            <div class="car-body">
+                <div class="car-wheels">
+                    <div class="wheel wheel-left"></div>
+                    <div class="wheel wheel-right"></div>
+                </div>
+                <div class="car-frame">
+                    <div class="headlight left-light"></div>
+                    <div class="headlight right-light"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="brand-name">BMW</span>
+                            <span class="tagline">MOTORRAD</span>
+                        </h1>
+                        <p class="hero-subtitle">Experience the ultimate driving machine. Precision engineering meets raw power in every BMW motorcycle.</p>
+
+
+                        <div class="hero-buttons">
+                            <a href="models.html" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-motorcycle"></i> Explore Models
+                            </a>
+                            <a href="gallery.html" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-images"></i> View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Models Section -->
+    <section class="featured-models py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Featured Motorcycles</h2>
+                    <p class="section-subtitle">Discover our latest high-performance machines</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/bmw-s1000rr-standard1737458444675.jpg?q=80" alt="BMW S1000RR" class="img-fluid">
+                            <div class="model-overlay">
+                                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modelModal1">
+                                   
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW S1000RR</h5>
+                            <p class="model-specs">1000cc • 205 HP • 3.1s 0-100</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://i.pinimg.com/1200x/90/ff/5a/90ff5a79f90f40d132d0d60052b3ce9e.jpg" alt="BMW R1250GS" class="img-fluid">
+                            <div class="model-overlay">
+                                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modelModal2">
+                                   
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW R1250GS</h5>
+                            <p class="model-specs">1254cc • 136 HP • Adventure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://imgd.aeplcdn.com/664x374/n/bw/models/colors/bmw-select-model-blackstorm-metallic-1677042454441.png?q=80" alt="BMW K1600GTL" class="img-fluid">
+                            <div class="model-overlay">
+                                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modelModal3">
+                                </button>
+                            </div>
+                        </div>
+                        <div class="model-info mt-3">
+                            <h5 class="model-title">BMW K1600GTL</h5>
+                            <p class="model-specs">1649cc • 160 HP • Touring</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Sign In Modal -->
+    <div class="modal fade" id="signinModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-user me-2"></i>Sign In to BMW Motorrad
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="signinForm">
+                        <div class="mb-3">
+                            <label for="signinEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="signinEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signinPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="signinPassword" placeholder="Enter your password" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Remember me</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-sign-in-alt me-2"></i>Sign In
+                        </button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p class="mb-0">Don't have an account?
+                            <a href="#" class="text-primary">Sign up here</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-search me-2"></i>Search BMW Motorrad
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="searchForm">
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" id="searchInput" placeholder="Search models, features, specifications..." aria-label="Search">
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="search-suggestions">
+                        <h6>Popular Searches:</h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-secondary">S1000RR</span>
+                            <span class="badge bg-secondary">R1250GS</span>
+                            <span class="badge bg-secondary">Adventure</span>
+                            <span class="badge bg-secondary">Touring</span>
+                            <span class="badge bg-secondary">Performance</span>
+                            <span class="badge bg-secondary">M5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
